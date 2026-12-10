@@ -1,0 +1,9 @@
+{
+  "name": "aire",
+  "private": true,
+  "type": "module",
+  "description": "Aire: contador de tabacos, pausa antes del primero y respiración 4-7-8. App web instalable, sin dependencias.",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
